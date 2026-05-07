@@ -33,6 +33,7 @@ An intelligent web application built with **Streamlit** and **IBM Granite NLP** 
  📁 Project Structure
 
 prescription-verifier/
+
 ├── app.py                  # Main Streamlit application
 
 ├── requirements.txt        # Python dependencies
