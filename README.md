@@ -20,9 +20,13 @@ An intelligent web application built with **Streamlit** and **IBM Granite NLP** 
 | Layer               | Technology |
 
 | Frontend & Backend  | Python, Streamlit |
+
 | NLP Processing      | IBM Granite (via HuggingFace Transformers) |
+
 | Data Visualization  | Plotly Express, Plotly Graph Objects |
+
 | Data Handling       | Pandas, NumPy |
+
 | Drug Logic          | Custom DrugDatabase, PrescriptionVerifier classes |
 
 
@@ -30,7 +34,9 @@ An intelligent web application built with **Streamlit** and **IBM Granite NLP** 
 
 prescription-verifier/
 ├── app.py                  # Main Streamlit application
+
 ├── requirements.txt        # Python dependencies
+
 └── README.md               # Project documentation
 
 
