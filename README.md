@@ -99,4 +99,5 @@ Option 2 — Text Analysis (NLP)
 🙋‍♀️ Author
 
 Afrah R
-B.Tech Computer Science and Business Systems
+
+B.Tech Computer Science and Business Systems student
